@@ -139,7 +139,7 @@ For normal use, leave developer mode off.
 
 ## Compatibility And Limitations
 
-- Jellycheckr currently targets Jellyfin `10.9.x`.
+- Jellycheckr currently targets Jellyfin `10.11.x` (fork build targets `10.11.11`).
 - The interactive Jellyfin Web prompt depends on the Jellyfin File Transformation plugin being installed and available.
 - Native clients do not show the Jellycheckr modal. They rely on server fallback behavior instead.
 - Client messaging before pause is best-effort and may not behave the same across all clients.
